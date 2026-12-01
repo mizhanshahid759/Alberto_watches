@@ -1,0 +1,11 @@
+
+
+
+
+body.page-luxury .page-hero {
+    background-image: url('/images.html/luxary.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-luxury .collection-area .section-heading{margin-bottom:25px}

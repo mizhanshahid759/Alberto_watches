@@ -1,0 +1,7 @@
+body.page-couple .page-hero {
+    background-image: url('/images.html/couple.png2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-couple .collection-area .section-heading{margin-bottom:25px}

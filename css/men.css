@@ -1,0 +1,8 @@
+/* MEN PAGE STYLES */
+body.page-men .page-hero {
+    background-image: url('/images.html/men.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-men .collection-area .section-heading{margin-bottom:25px}

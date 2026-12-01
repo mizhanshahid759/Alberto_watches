@@ -1,0 +1,10 @@
+
+
+
+body.page-children .page-hero {
+    background-image: url('/images.html/children.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-childrena .collection-area .section-heading{margin-bottom:25px}

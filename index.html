@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | ALBERTO WATCHES</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="page-index">
+    <div class="topline"><span>COMPLIMENTARY DELIVERY ON ORDERS OVER Rs. 10,000</span><span>CRAFTED FOR EVERY MOMENT ·
+            ALBERTO WATCHES</span><a href="collection.html">EXPLORE COLLECTION <i class="bi bi-arrow-up-right"></i></a>
+    </div>
+    <header class="site-header">
+        <div class="nav-wrap"><a class="logo" href="index.html"><span class="logo-symbol">A</span><span
+                    class="logo-type">ALBERTO<small>WATCHES</small></span></a><button class="menu-toggle"
+                aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')"><i
+                    class="bi bi-list"></i></button>
+            <nav class="nav-links">
+                <ul>
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a class="" href="men.html">Men</a></li>
+                    <li><a class="" href="women.html">Women</a></li>
+                    <li><a class="" href="children.html">Children</a></li>
+                    <li><a class="" href="couple.html">Couple</a></li>
+                    <li><a class="" href="luxury.html">Luxury</a></li>
+                    <li><a class="" href="premium.html">Premium</a></li>
+                    <li><a class="" href="smart.html">Smart</a></li>
+                    <li><a class="" href="collection.html">Collection</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><button aria-label="Search" onclick="openSearch()"><i
+                        class="bi bi-search"></i></button><a href="login.html" aria-label="Account"><i
+                        class="bi bi-person"></i></a><a href="cart.html" aria-label="Shopping bag"><i
+                        class="bi bi-bag"></i><b class="cart-count">0</b></a></div>
+        </div>
+    </header>
+    <main>
+        <section class="home-hero">
+            <div class="home-hero-content"><span class="hero-kicker">THE ART OF TIME · EST. 1978</span>
+                <h1>TIMELESS<br><em>ELEGANCE.</em></h1>
+                <p>Discover time, designed beautifully. Explore carefully selected timepieces for every style, every
+                    story and every second that matters.</p><a class="btn-gold" href="collection.html">EXPLORE
+                    COLLECTION <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+        </section>
+        <div class="quick-links">
+            <a class="quick-link" href="men.html"><i class="bi bi-watch"></i><span>MEN</span></a><a class="quick-link"
+                href="women.html"><i class="bi bi-gem"></i><span>WOMEN</span></a><a class="quick-link"
+                href="children.html"><i class="bi bi-stars"></i><span>CHILDREN</span></a><a class="quick-link"
+                href="couple.html"><i class="bi bi-heart"></i><span>COUPLE</span></a><a class="quick-link"
+                href="luxury.html"><i class="bi bi-award"></i><span>LUXURY</span></a><a class="quick-link"
+                href="smart.html"><i class="bi bi-smartwatch"></i><span>SMART</span></a>
+        </div>
+        <section class="home-section">
+            <div class="section-heading"><span class="eyebrow">THE SIGNATURE EDIT</span>
+                <h2>Timepieces worth remembering.</h2>
+                <p>Explore our most-loved designs, selected for their distinctive character and everyday versatility.
+                </p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card"><a class="product-photo" href="product.html?id=1"><img
+                            src="/images.html/img1.png"
+                            alt="Aurelius watch"><span class="sale-tag">30% OFF</span><span class="rating-tag">★
+                            4.9</span></a>
+                    <div class="product-meta"><span>Men • Leather</span>
+                        <h3>Aurelius</h3>
+                        <div class="price-line"><del>Rs. 16,999</del><strong>Rs. 11,999</strong></div><button
+                            class="add-button" onclick="addToCart(1)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=2"><img
+                            src="/images.html/image for home 2.png"
+                            alt="Monarch watch"><span class="sale-tag">25% OFF</span><span class="rating-tag">★
+                            4.8</span></a>
+                    <div class="product-meta"><span>Men • Stainless Steel</span>
+                        <h3>Monarch</h3>
+                        <div class="price-line"><del>Rs. 19,999</del><strong>Rs. 14,999</strong></div><button
+                            class="add-button" onclick="addToCart(2)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=3"><img
+                            src="/images.html/home 333333.png"
+                            alt="Chronos watch"><span class="sale-tag">33% OFF</span><span class="rating-tag">★
+                            4.9</span></a>
+                    <div class="product-meta"><span>Men • Classic</span>
+                        <h3>Chronos</h3>
+                        <div class="price-line"><del>Rs. 14,999</del><strong>Rs. 9,999</strong></div><button
+                            class="add-button" onclick="addToCart(3)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=4"><img
+                            src="/images.html/womenhome3.png"
+                            alt="Celeste watch"><span class="sale-tag">28% OFF</span><span class="rating-tag">★
+                            5.0</span></a>
+                    <div class="product-meta"><span>Women • Bracelet</span>
+                        <h3>Celeste</h3>
+                        <div class="price-line"><del>Rs. 17,999</del><strong>Rs. 12,999</strong></div><button
+                            class="add-button" onclick="addToCart(4)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center mt-4"><a class="btn-gold" href="collection.html">VIEW ALL PRODUCTS <i
+                        class="bi bi-arrow-right"></i></a></div>
+        </section>
+        <section class="home-video">
+            <div class="video-story"><video autoplay muted loop playsinline
+                    poster="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=85">
+                    <source src="https://videos.pexels.com/video-files/3195394/3195394-hd_1920_1080_25fps.mp4"
+                        type="video/mp4">
+                </video>
+                <div class="story-content"><span class="eyebrow">A STUDY IN DETAILS</span>
+                    <h2>More than a way<br>to tell time.</h2>
+                    <p>Every detail has a purpose. Every design tells a story. Discover the feeling of finding the right
+                        watch.</p><a class="btn-outline-light" href="luxury.html">DISCOVER LUXURY <i
+                            class="bi bi-arrow-up-right"></i></a>
+                </div>
+            </div>
+        </section>
+        <section class="home-section">
+            <div class="section-heading"><span class="eyebrow">EXPLORE YOUR WORLD</span>
+                <h2>Collections for every moment.</h2>
+                <p>From everyday essentials to statement pieces, find your own expression of time.</p>
+            </div>
+            <div class="category-tiles"><a class="category-tile" href="men.html"><img
+                        src="/images.html/for him .png"
+                        alt="Men watches"><span>For Him ↗</span></a><a class="category-tile" href="women.html"><img
+                        src="/images.html/for her.png"
+                        alt="Women watches"><span>For Her ↗</span></a><a class="category-tile" href="couple.html"><img
+                        src="/images.html/for two .png"
+                        alt="Couple watches"><span>For Two ↗</span></a><a class="category-tile" href="smart.html"><img
+                        src="/images.html/smart living.png"
+                        alt="Smart watches"><span>Smart Living ↗</span></a></div>
+        </section>
+        <section class="split-promo"><img
+                src="/images.html/perfect 2.png"
+                alt="Luxury watch detail">
+            <div><span class="eyebrow">THE ALBERTO STANDARD</span>
+                <h2>Designed to make<br>an impression.</h2>
+                <p>Explore premium finishes, considered details and versatile silhouettes. Find a timepiece that feels
+                    unmistakably yours.</p><a class="btn-gold align-self-start" href="premium.html">SHOP PREMIUM <i
+                        class="bi bi-arrow-up-right"></i></a>
+            </div>
+        </section>
+        <section class="home-section">
+            <div class="section-heading"><span class="eyebrow">NEW & NOTABLE</span>
+                <h2>Discover the latest arrivals.</h2>
+                <p>Fresh designs with a timeless point of view.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card"><a class="product-photo" href="product.html?id=5"><img
+                            src="/images.html/elegant .png"
+                            alt="Luna watch"><span class="sale-tag">30% OFF</span><span class="rating-tag">★
+                            4.8</span></a>
+                    <div class="product-meta"><span>Women • Elegant</span>
+                        <h3>Luna</h3>
+                        <div class="price-line"><del>Rs. 12,999</del><strong>Rs. 8,999</strong></div><button
+                            class="add-button" onclick="addToCart(5)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=6"><img
+                            src="/images.html/smart women.png"
+                            alt="Pulse X watch"><span class="sale-tag">27% OFF</span><span class="rating-tag">★
+                            4.9</span></a>
+                    <div class="product-meta"><span>Smart • AMOLED</span>
+                        <h3>Pulse X</h3>
+                        <div class="price-line"><del>Rs. 21,999</del><strong>Rs. 15,999</strong></div><button
+                            class="add-button" onclick="addToCart(6)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=7"><img
+                            src="/images.html/black 22222.png"
+                            alt="Legacy watch"><span class="sale-tag">24% OFF</span><span class="rating-tag">★
+                            4.9</span></a>
+                    <div class="product-meta"><span>Men •premium</span>
+                        <h3>Legacy</h3>
+                        <div class="price-line"><del>Rs. 24,999</del><strong>Rs. 18,999</strong></div><button
+                            class="add-button" onclick="addToCart(7)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+                <article class="product-card"><a class="product-photo" href="product.html?id=8"><img
+                            src="/images.html/women classic .png"
+                            alt="Petite Grace watch"><span class="sale-tag">26% OFF</span><span class="rating-tag">★
+                            4.8</span></a>
+                    <div class="product-meta"><span>Women • Classic</span>
+                        <h3>Petite Grace</h3>
+                        <div class="price-line"><del>Rs. 14,999</del><strong>Rs. 10,999</strong></div><button
+                            class="add-button" onclick="addToCart(8)">ADD TO BAG <i
+                                class="bi bi-arrow-up-right"></i></button>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="video-story"><video autoplay muted loop playsinline
+                poster="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85">
+                <source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_25fps.mp4"
+                    type="video/mp4">
+            </video>
+            <div class="story-content"><span class="eyebrow">MAKE EVERY SECOND YOURS</span>
+                <h2>Find your time.<br>Define your style.</h2>
+                <p>From first light to last call, ALBERTO is made to move with you.</p><a href="collection.html"
+                    class="btn-outline-light">SHOP ALL WATCHES <i class="bi bi-arrow-up-right"></i></a>
+            </div>
+        </section>
+        <div class="trust-strip">
+            <div><i class="bi bi-award"></i><b>TIMELESS DESIGN</b><span>MADE TO BE WORN</span></div>
+            <div><i class="bi bi-shield-check"></i><b>WARRANTY SUPPORT</b><span>PEACE OF MIND</span></div>
+            <div><i class="bi bi-truck"></i><b>DELIVERY</b><span>ACROSS PAKISTAN</span></div>
+            <div><i class="bi bi-arrow-repeat"></i><b>EASY EXCHANGE</b><span>SHOP WITH CONFIDENCE</span></div>
+        </div>
+    </main>
+    <section class="newsletter-band">
+        <div><span class="eyebrow">THE ALBERTO LETTER</span>
+            <h2>A little more time for what matters.</h2>
+            <p>Sign up for collection launches, stories and selected offers.</p>
+        </div>
+        <form onsubmit="event.preventDefault();alert('Thank you for subscribing!')"><input type="email" required
+                placeholder="Enter your email address"><button type="submit">SUBSCRIBE <i
+                    class="bi bi-arrow-right"></i></button></form>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-about"><a class="logo footer-logo" href="index.html"><span
+                        class="logo-symbol">A</span><span class="logo-type">ALBERTO<small>WATCHES</small></span></a>
+                <p>Time is personal. Discover thoughtfully selected timepieces that bring confidence, character and
+                    elegance to every moment.</p>
+                <div class="social-links"><a href="#"><i class="bi bi-instagram"></i></a><a href="#"><i
+                            class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-tiktok"></i></a></div>
+            </div>
+            <div>
+                <h4>EXPLORE</h4><a href="men.html">Men's watches</a><a href="women.html">Women's watches</a><a
+                    href="children.html">Children's watches</a><a href="couple.html">Couple watches</a>
+            </div>
+            <div>
+                <h4>COLLECTIONS</h4><a href="luxury.html">Luxury</a><a href="premium.html">Premium</a><a
+                    href="smart.html">Smart watches</a><a href="collection.html">All collections</a>
+            </div>
+            <div>
+                <h4>HELP & SUPPORT</h4><a href="contact.html">Contact us</a><a href="contact.html">Shipping
+                    information</a><a href="contact.html">Returns & exchange</a><a href="login.html">My account</a>
+            </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 ALBERTO WATCHES. Student project demo.</span><span>TIMELESS ELEGANCE ·
+                EVERY SECOND MATTERS</span></div>
+    </footer>
+    <div class="search-modal" id="searchModal">
+        <div class="search-box"><button class="search-close" onclick="closeSearch()"><i
+                    class="bi bi-x-lg"></i></button><span class="eyebrow">ALBERTO / DISCOVER</span>
+            <h2>Find your perfect timepiece.</h2>
+            <form onsubmit="event.preventDefault();runSearch()"><input id="siteSearch"
+                    placeholder="Search watches, styles or collections..."><button>SEARCH <i
+                        class="bi bi-arrow-up-right"></i></button></form>
+            <div class="search-suggestions"><a href="men.html">Men</a><a href="women.html">Women</a><a
+                    href="smart.html">Smart</a><a href="luxury.html">Luxury</a></div>
+        </div>
+    </div>
+    <div class="toast-message" id="toastMessage"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

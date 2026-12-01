@@ -1,0 +1,196 @@
+
+
+body.page-index .page-hero {
+    background-image: url('/images.html/home2.png')
+}
+
+.home-hero {
+    height: min(690px, 78vh);
+    min-height: 520px;
+    background: url("/images.html/home2.png") center/cover;
+    position: relative;
+    color: #fff;
+    display: flex;
+    align-items: center
+}
+
+.home-hero:before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #080808d9 0%, #08080855 55%, transparent)
+}
+
+.home-hero-content {
+    position: relative;
+    padding: 0 9%;
+    max-width: 780px
+}
+
+.home-hero h1 {
+    font: clamp(48px, 7vw, 88px)/1.02 'Playfair Display', serif;
+    margin: 18px 0
+}
+
+.home-hero p {
+    font-size: 14px;
+    color: #eee;
+    line-height: 1.9;
+    max-width: 470px
+}
+
+.home-hero .hero-kicker {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #d7c29c
+}
+
+.quick-links {
+    max-width: 1300px;
+    margin: -42px auto 0;
+    position: relative;
+    z-index: 5;
+    padding: 0 5%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px
+}
+
+.quick-link {
+    background: white;
+    padding: 20px 10px;
+    text-align: center;
+    box-shadow: 0 10px 35px #00000012;
+    border: 1px solid #eee;
+    transition: .25s
+}
+
+.quick-link:hover {
+    transform: translateY(-5px);
+    border-color: #b89b6a
+}
+
+.quick-link i {
+    font-size: 24px;
+    color: #a88d60;
+    display: block;
+    margin-bottom: 9px
+}
+
+.quick-link span {
+    font-size: 10px;
+    letter-spacing: 1px
+}
+
+.home-section {
+    max-width: 1350px;
+    margin: auto;
+    padding: 85px 5%
+}
+
+ .split-promo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 440px;
+    background: #111;
+    color: #fff
+} 
+
+.split-promo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    min-height: 350px
+}
+
+.split-promo div {
+    padding: 55px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center
+}
+
+.split-promo h2 {
+    font: 42px 'Playfair Display', serif
+}
+
+.split-promo p {
+    font-size: 13px;
+    color: #bbb;
+    line-height: 1.8
+}
+
+.category-tiles {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px
+}
+
+.category-tile {
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    color: white
+}
+
+.category-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s
+}
+
+.category-tile:hover img {
+    transform: scale(1.06)
+}
+
+.category-tile:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, #0009)
+}
+
+.category-tile span {
+    position: absolute;
+    z-index: 1;
+    bottom: 18px;
+    left: 18px;
+    font: 22px 'Playfair Display', serif
+}
+
+.home-video {
+    margin: 0 5% 75px
+}
+
+.home-video .video-story {
+    min-height: 480px
+}
+
+@media(max-width:700px) {
+    .quick-links {
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 0;
+        padding-top: 15px
+    }
+
+    .home-hero {
+        min-height: 500px
+    }
+
+    .split-promo {
+        grid-template-columns: 1fr
+    }
+
+    .split-promo div {
+        padding: 35px
+    }
+
+    .category-tiles {
+        grid-template-columns: repeat(2, 1fr)
+    }
+
+    .category-tile {
+        height: 190px
+    }
+}

@@ -1,0 +1,8 @@
+/* WOMEN PAGE STYLES */
+body.page-women .page-hero {
+    background-image: url('/images.html/img2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-women .collection-area .section-heading{margin-bottom:25px}

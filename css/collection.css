@@ -1,0 +1,12 @@
+
+
+
+
+
+body.page-collection .page-hero {
+    background-image: url('/images.html/collection.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-collection .collection-area .section-heading{margin-bottom:25px}

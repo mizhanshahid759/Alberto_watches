@@ -1,0 +1,12 @@
+
+
+
+
+
+body.page-smart .page-hero {
+    background-image: url('/images.html/smart.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.page-smart .collection-area .section-heading{margin-bottom:25px}

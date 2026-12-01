@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Account | ALBERTO WATCHES</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body class="page-login">
+    <div class="topline"><span>COMPLIMENTARY DELIVERY ON ORDERS OVER Rs. 10,000</span><span>CRAFTED FOR EVERY MOMENT ·
+            ALBERTO WATCHES</span><a href="collection.html">EXPLORE COLLECTION <i class="bi bi-arrow-up-right"></i></a>
+    </div>
+    <header class="site-header">
+        <div class="nav-wrap"><a class="logo" href="index.html"><span class="logo-symbol">A</span><span
+                    class="logo-type">ALBERTO<small>WATCHES</small></span></a><button class="menu-toggle"
+                aria-label="Open menu" onclick="document.querySelector('.nav-links').classList.toggle('open')"><i
+                    class="bi bi-list"></i></button>
+            <nav class="nav-links">
+                <ul>
+                    <li><a class="" href="index.html">Home</a></li>
+                    <li><a class="" href="men.html">Men</a></li>
+                    <li><a class="" href="women.html">Women</a></li>
+                    <li><a class="" href="children.html">Children</a></li>
+                    <li><a class="" href="couple.html">Couple</a></li>
+                    <li><a class="" href="luxury.html">Luxury</a></li>
+                    <li><a class="" href="premium.html">Premium</a></li>
+                    <li><a class="" href="smart.html">Smart</a></li>
+                    <li><a class="" href="collection.html">Collection</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions"><button aria-label="Search" onclick="openSearch()"><i
+                        class="bi bi-search"></i></button><a href="login.html" aria-label="Account"><i
+                        class="bi bi-person"></i></a><a href="cart.html" aria-label="Shopping bag"><i
+                        class="bi bi-bag"></i><b class="cart-count">0</b></a></div>
+        </div>
+    </header>
+    <main>
+        <form class="simple-form"
+            onsubmit="event.preventDefault();showToast('Demo sign-in submitted. Connect a backend for real accounts.')">
+            <span class="eyebrow">ALBERTO ACCOUNT</span>
+            <h1>Welcome back.</h1>
+            <p>Sign in to keep your favourite timepieces close.</p><label>EMAIL ADDRESS</label><input type="email"
+                required placeholder="name@example.com"><label>PASSWORD</label><input type="password" required
+                minlength="6" placeholder="Enter your password"><button type="submit">SIGN IN <i
+                    class="bi bi-arrow-right"></i></button>
+            <p class="text-center mt-3">New here? <a href="#" onclick="showToast('Registration demo only.')">Create an
+                    account</a></p>
+        </form>
+    </main>
+    <section class="newsletter-band">
+        <div><span class="eyebrow">THE ALBERTO LETTER</span>
+            <h2>A little more time for what matters.</h2>
+            <p>Sign up for collection launches, stories and selected offers.</p>
+        </div>
+        <form onsubmit="event.preventDefault();alert('Thank you for subscribing!')"><input type="email" required
+                placeholder="Enter your email address"><button type="submit">SUBSCRIBE <i
+                    class="bi bi-arrow-right"></i></button></form>
+    </section>
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-about"><a class="logo footer-logo" href="index.html"><span
+                        class="logo-symbol">A</span><span class="logo-type">ALBERTO<small>WATCHES</small></span></a>
+                <p>Time is personal. Discover thoughtfully selected timepieces that bring confidence, character and
+                    elegance to every moment.</p>
+                <div class="social-links"><a href="#"><i class="bi bi-instagram"></i></a><a href="#"><i
+                            class="bi bi-facebook"></i></a><a href="#"><i class="bi bi-tiktok"></i></a></div>
+            </div>
+            <div>
+                <h4>EXPLORE</h4><a href="men.html">Men's watches</a><a href="women.html">Women's watches</a><a
+                    href="children.html">Children's watches</a><a href="couple.html">Couple watches</a>
+            </div>
+            <div>
+                <h4>COLLECTIONS</h4><a href="luxury.html">Luxury</a><a href="premium.html">Premium</a><a
+                    href="smart.html">Smart watches</a><a href="collection.html">All collections</a>
+            </div>
+            <div>
+                <h4>HELP & SUPPORT</h4><a href="contact.html">Contact us</a><a href="contact.html">Shipping
+                    information</a><a href="contact.html">Returns & exchange</a><a href="login.html">My account</a>
+            </div>
+        </div>
+        <div class="footer-bottom"><span>© 2026 ALBERTO WATCHES. Student project demo.</span><span>TIMELESS ELEGANCE ·
+                EVERY SECOND MATTERS</span></div>
+    </footer>
+    <div class="search-modal" id="searchModal">
+        <div class="search-box"><button class="search-close" onclick="closeSearch()"><i
+                    class="bi bi-x-lg"></i></button><span class="eyebrow">ALBERTO / DISCOVER</span>
+            <h2>Find your perfect timepiece.</h2>
+            <form onsubmit="event.preventDefault();runSearch()"><input id="siteSearch"
+                    placeholder="Search watches, styles or collections..."><button>SEARCH <i
+                        class="bi bi-arrow-up-right"></i></button></form>
+            <div class="search-suggestions"><a href="men.html">Men</a><a href="women.html">Women</a><a
+                    href="smart.html">Smart</a><a href="luxury.html">Luxury</a></div>
+        </div>
+    </div>
+    <div class="toast-message" id="toastMessage"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
